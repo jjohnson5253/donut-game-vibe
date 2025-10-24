@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catch the Donut</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="ui">
+        <div id="score">Score: 0</div>
+        <div id="timer">Time: 30s</div>
+    </div>
+    <div id="game-over" class="hidden">
+        <h1>Game Over!</h1>
+        <p id="final-score">You collected 0 donuts!</p>
+        <p class="refresh-hint">Refresh to play again</p>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
